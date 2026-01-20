@@ -10,6 +10,12 @@
 * Parte real, primer elemento del par ordenado. 
 * Parte imaginaria, segundo elemento del par ordenado. 
 Para representarlos en python se hace con j
-`z= 2 + 5j`
 
+`z = 2 + 5j` (Parte imaginaria pegada)
+
+También se puede con:
+
+`z = complex(1, -7)`
+
+Se puede extraer la parte real con la funcion `.real` `z.real`
 
