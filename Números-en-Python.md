@@ -18,4 +18,7 @@ También se puede con:
 `z = complex(1, -7)`
 
 Se puede extraer la parte real con la funcion `.real` `z.real`
+
 La letra j siempre tiene que ir precedida por el número que conforma su parte imaginaria, asi sea 1 
+
+Para calcular el modulo se usa `abs()`
